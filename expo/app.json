@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Porchlight",
+    "slug": "porchlight",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "run.handset.porchlight.expo",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "run.handset.porchlight.expo",
+      "adaptiveIcon": {
+        "backgroundImage": "./assets/icon.png",
+        "foregroundImage": "./assets/adaptive-foreground.png"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Porchlight sends a photo you pick from your library.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
