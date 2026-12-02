@@ -25,6 +25,11 @@ Handset and loupe.
 The display name is "Porchlight" everywhere and the icon comes from
 `art/icon.png`.
 
+The SwiftUI version puts the chat in a "Chats" tab and adds a "Metrics" tab: a
+long, scrolling store dashboard with charts, cards and nested layouts
+(`swiftui/Porchlight/Metrics/`). It gives hot-reload demos a heavy screen to edit
+next to the light one.
+
 ## Versions
 
 | Folder | Framework | App id | Photo input |

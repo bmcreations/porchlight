@@ -5,7 +5,7 @@ let plog = Logger(subsystem: "run.handset.porchlight", category: "paste")
 
 @main
 struct PorchlightApp: App {
-    var body: some Scene { WindowGroup { ChatView() } }
+    var body: some Scene { WindowGroup { MainView() } }
 }
 
 struct Message: Identifiable {
